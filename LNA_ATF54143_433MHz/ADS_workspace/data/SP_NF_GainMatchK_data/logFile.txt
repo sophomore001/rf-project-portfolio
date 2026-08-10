@@ -1,0 +1,25 @@
+
+hpeesofsim (*) 640.shp Mar 23 2026, MINT version 5
+    (64-bit windows built: Tue Mar 24, 2026 04:31:30 +0000)
+
+***** Simulation started at Sun Aug  2 16:23:38 2026
+      Running on host: "communication-fundamentals"
+      In Directory: "D:\Program Files\Keysight\ATF54143_wrk\data"
+      Process ID: 29240
+
+Pt DC convergence is used.
+
+SP SP1[1] <ATF54143_lib:SP_NF_GainMatchK:schematic>   freq=(300 MHz->600 MHz)
+
+
+Resource usage:
+    Total CPU time            =    23.78 seconds.
+    Simulation stopwatch time =     0.17 seconds.
+    Total stopwatch time      =     0.68 seconds.
+
+    Memory used:  125 MBytes
+
+    Max threads used:  37
+        (NOTE: max threads includes very-low-CPU-usage support threads,
+         as well as high-CPU-usage computational threads.)
+

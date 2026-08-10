@@ -1,0 +1,15 @@
+# ADS/HFSS generated or machine-specific files
+*.log
+*.rec
+*.status
+*.prf
+*.orig
+*.bak
+*.tmp
+*~
+*.lck
+**/.oalib/
+
+# Operating-system files
+Thumbs.db
+.DS_Store

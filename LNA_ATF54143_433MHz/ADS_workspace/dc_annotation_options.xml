@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<dc_annotation_options>
+ <options ToggleCurrent="true" ToggleVoltage="false" cell="DC" library="ATF54143_lib" view="schematic"/>
+ <options ToggleCurrent="true" ToggleVoltage="true" cell="DC_TEST" library="ATF54143_lib" view="schematic"/>
+ <options ToggleCurrent="false" ToggleVoltage="false" cell="LNA_MAIN_S" library="ATF54143_lib" view="schematic"/>
+</dc_annotation_options>

@@ -1,0 +1,82 @@
+
+hpeesofsim (*) 640.shp Mar 23 2026, MINT version 5
+    (64-bit windows built: Tue Mar 24, 2026 04:31:30 +0000)
+
+***** Simulation started at Tue Jul 28 15:48:54 2026
+      Running on host: "communication-fundamentals"
+      In Directory: "D:\Program Files\Keysight\PA_960MHz_CGH40010F_wrk\data"
+      Process ID: 4352
+
+Warning detected by hpeesofsim during netlist flattening.
+    Resistor `X1.X2.R2' is shorted.
+
+Warning detected by hpeesofsim during netlist flattening.
+    Capacitor `X1.X2.C8' is shorted.
+
+Warning detected by hpeesofsim in topology check during circuit set up.
+    Number of nodes with only one device attached (topology corrected): 1
+
+Warning detected by hpeesofsim in topology check during circuit set up.
+    Number of nodes with only one device attached (topology corrected): 1
+    Number of nodes with no DC path to ground (topology corrected): 1
+
+
+CT Sweep1[1] <PA_960MHz_CGH40010F_lib:PA_06_Final_SP:schematic>   Rbias=(0->100)
+Pt DC convergence is used.
+
+SP Sweep1[1].SP1[1/11] <PA_960MHz_CGH40010F_lib:PA_06_Final_SP:schematic>  Rbias=0  freq=(100 MHz->10 GHz)
+
+
+SP Sweep1[1].SP1[2/11] <PA_960MHz_CGH40010F_lib:PA_06_Final_SP:schematic>  Rbias=10  freq=(100 MHz->10 GHz)
+
+
+SP Sweep1[1].SP1[3/11] <PA_960MHz_CGH40010F_lib:PA_06_Final_SP:schematic>  Rbias=20  freq=(100 MHz->10 GHz)
+
+
+SP Sweep1[1].SP1[4/11] <PA_960MHz_CGH40010F_lib:PA_06_Final_SP:schematic>  Rbias=30  freq=(100 MHz->10 GHz)
+
+
+SP Sweep1[1].SP1[5/11] <PA_960MHz_CGH40010F_lib:PA_06_Final_SP:schematic>  Rbias=40  freq=(100 MHz->10 GHz)
+
+
+SP Sweep1[1].SP1[6/11] <PA_960MHz_CGH40010F_lib:PA_06_Final_SP:schematic>  Rbias=50  freq=(100 MHz->10 GHz)
+
+
+SP Sweep1[1].SP1[7/11] <PA_960MHz_CGH40010F_lib:PA_06_Final_SP:schematic>  Rbias=60  freq=(100 MHz->10 GHz)
+
+
+SP Sweep1[1].SP1[8/11] <PA_960MHz_CGH40010F_lib:PA_06_Final_SP:schematic>  Rbias=70  freq=(100 MHz->10 GHz)
+
+
+SP Sweep1[1].SP1[9/11] <PA_960MHz_CGH40010F_lib:PA_06_Final_SP:schematic>  Rbias=80  freq=(100 MHz->10 GHz)
+
+
+SP Sweep1[1].SP1[10/11] <PA_960MHz_CGH40010F_lib:PA_06_Final_SP:schematic>  Rbias=90  freq=(100 MHz->10 GHz)
+
+
+SP Sweep1[1].SP1[11/11] <PA_960MHz_CGH40010F_lib:PA_06_Final_SP:schematic>  Rbias=100  freq=(100 MHz->10 GHz)
+
+Warning detected by hpeesofsim during circuit set up.
+    Unable to resolve variable(s) or functions(s) in expression ` Pout_dBm = dBm(Vout[1],50)'
+        Vout
+
+Warning detected by hpeesofsim during circuit set up.
+    Unable to resolve variable(s) or functions(s) in expression `Idc = abs(real(V_DC1.i[0]))'
+        V_DC1.i
+
+Warning detected by hpeesofsim during circuit set up.
+    Unable to resolve variable(s) or functions(s) in expression `Pdc = 28 * Idc'
+        V_DC1.i
+
+
+Resource usage:
+    Total CPU time            =     1.12 seconds.
+    Simulation stopwatch time =     0.15 seconds.
+    Total stopwatch time      =     0.62 seconds.
+
+    Memory used:  128 MBytes
+
+    Max threads used:  37
+        (NOTE: max threads includes very-low-CPU-usage support threads,
+         as well as high-CPU-usage computational threads.)
+

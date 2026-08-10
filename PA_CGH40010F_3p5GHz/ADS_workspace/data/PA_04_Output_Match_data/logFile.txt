@@ -1,0 +1,1027 @@
+
+hpeesofsim (*) 640.shp Mar 23 2026, MINT version 5
+    (64-bit windows built: Tue Mar 24, 2026 04:31:30 +0000)
+
+***** Simulation started at Tue Jul 28 15:49:02 2026
+      Running on host: "communication-fundamentals"
+      In Directory: "D:\Program Files\Keysight\PA_960MHz_CGH40010F_wrk\data"
+      Process ID: 26916
+
+Warning detected by hpeesofsim during netlist flattening.
+    Resistor `X1.X2.R2' is shorted.
+
+Warning detected by hpeesofsim during netlist flattening.
+    Capacitor `X1.X2.C8' is shorted.
+
+Warning detected by hpeesofsim in topology check during circuit set up.
+    Number of nodes with only one device attached (topology corrected): 1
+    Number of nodes with no DC path to ground (topology corrected): 1
+
+
+CT Sweep1[1] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>   Pin_dBm=(10->35)
+
+HB Sweep1[1].HB1[1/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+Pt DC convergence is used.
+    Number of tones:   1.
+    Number of frequencies:   6.
+    Number of time samples:  16.
+    Number of HB equations (problem size): 539.
+    Auto mode: on.
+    Convergence mode: Auto.
+    Linear solver: direct.
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	69.7618 mA  	100.0             
+1.0 	4.61517 mA  	100.0	20.5684 mV   
+1.1 	321.251 uA  	100.0	1.91121 mV   
+1.2 	23.5821 uA  	100.0	131.211 uV   
+1.3 	1.511 uA    	100.0	8.81988 uV   
+1.4 	98.133 nA   	100.0	561.32 nV    
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              4.673e-04       >       5.427e-06
+X1.X2._net502           4.673e-04       >       5.427e-06
+X1.X2.vg1               5.016e-05       >       1.218e-06
+X1.X2._net642           4.532e-05       >       1.252e-06
+X1.X2._net660           4.526e-05       >       1.252e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 4.673e-04 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 5.427e-06 for this waveform.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[2/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	2.71185 mA  	100.0             
+1.0*	2.71185 mA  	 50.0	750.684 mV   
+2.0*	2.29329 mA  	100.0	368.748 mV   
+3.0*	1.10948 mA  	100.0	6.83134 mV   
+4.0 	519.947 nA  	100.0	3.62029 uV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              9.547e-04       >       5.954e-06
+X1.X2._net502           9.547e-04       >       5.954e-06
+X1.X2.vg1               7.472e-05       >       1.247e-06
+X1.X2._net642           6.916e-05       >       1.285e-06
+X1.X2._net660           6.905e-05       >       1.285e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 9.547e-04 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 5.954e-06 for this waveform.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[3/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	3.04274 mA  	100.0             
+1.0*	3.04274 mA  	 25.0	820.878 mV   
+2.0*	2.66447 mA  	 50.0	609.931 mV   
+3.0*	2.27139 mA  	100.0	298.604 mV   
+4.0*	1.07559 mA  	100.0	8.22434 mV   
+5.0 	380.043 nA  	100.0	2.82522 uV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              1.928e-03       >       6.528e-06
+X1.X2._net502           1.928e-03       >       6.528e-06
+X1.X2.vd1g              1.336e-04       >       1.067e-06
+X1.X2._net615           1.331e-04       >       1.069e-06
+X1.X2.vg1               1.128e-04       >       1.281e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 1.928e-03 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 6.528e-06 for this waveform.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[4/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	3.414 mA    	100.0             
+1.0*	3.414 mA    	 25.0	885.925 mV   
+2.0*	3.17739 mA  	 50.0	653.985 mV   
+3.0*	2.92285 mA  	100.0	323.05 mV    
+4.0*	951.737 uA  	100.0	6.55303 mV   
+5.0 	174.094 nA  	100.0	1.00135 uV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              3.630e-03       >       7.143e-06
+X1.X2._net502           3.630e-03       >       7.143e-06
+X1.X2.vd1g              2.518e-04       >       1.074e-06
+X1.X2._net615           2.510e-04       >       1.076e-06
+X1.X2.vg1               1.728e-04       >       1.322e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 3.630e-03 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 7.143e-06 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[5/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	3.83058 mA  	100.0             
+1.0*	3.83058 mA  	 50.0	957.204 mV   
+2.0*	3.53474 mA  	100.0	464.532 mV   
+3.0*	1.78585 mA  	100.0	12.7771 mV   
+4.0 	375.906 nA  	100.0	3.08392 uV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              5.276e-03       >       7.808e-06
+X1.X2._net502           5.276e-03       >       7.808e-06
+X1.X2.vd1g              3.697e-04       >       1.081e-06
+X1.X2._net615           3.685e-04       >       1.084e-06
+X1.X2.vg1               2.406e-04       >       1.369e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 5.276e-03 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 7.808e-06 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[6/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	4.29798 mA  	100.0             
+1.0*	4.29798 mA  	 50.0	1.0322 V     
+2.0*	3.53265 mA  	100.0	512.719 mV   
+3.0*	1.07719 mA  	100.0	6.48501 mV   
+4.0 	75.7486 nA  	100.0	530.726 nV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              6.449e-03       >       8.538e-06
+X1.X2._net502           6.449e-03       >       8.538e-06
+X1.X2.vd1g              4.592e-04       >       1.090e-06
+X1.X2._net615           4.576e-04       >       1.093e-06
+X1.X2._net642           3.060e-04       >       1.477e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 6.449e-03 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 8.538e-06 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[7/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	4.82241 mA  	100.0             
+1.0 	4.20717 mA  	100.0	25.8943 mV   
+1.1*	130.759 uA  	100.0	778.57 uV    
+2.0 	3.01213 nA  	100.0	21.8597 nV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              7.240e-03       >       9.348e-06
+X1.X2._net502           7.240e-03       >       9.348e-06
+X1.X2.vd1g              5.243e-04       >       1.099e-06
+X1.X2._net615           5.222e-04       >       1.103e-06
+X1.X2._net642           3.804e-04       >       1.542e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 7.240e-03 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 9.348e-06 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[8/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	5.41083 mA  	100.0             
+1.0 	4.04339 mA  	100.0	32.9815 mV   
+1.1*	187.682 uA  	100.0	1.46638 mV   
+2.0 	2.99999 nA  	100.0	24.4686 nV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              7.874e-03       >       1.024e-05
+X1.X2._net502           7.874e-03       >       1.024e-05
+X1.X2.vd1g              5.792e-04       >       1.109e-06
+X1.X2._net615           5.762e-04       >       1.114e-06
+X1.X2._net642           4.640e-04       >       1.615e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 7.874e-03 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.024e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[9/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	6.07105 mA  	100.0             
+1.0*	6.07105 mA  	 50.0	1.38999 V    
+2.0*	4.62514 mA  	100.0	682.742 mV   
+3.0*	1.59316 mA  	100.0	14.9257 mV   
+4.0 	240.556 nA  	100.0	1.06131 uV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              8.265e-03       >       1.123e-05
+X1.X2._net502           8.265e-03       >       1.123e-05
+X1.X2.vd1g              6.167e-04       >       1.120e-06
+X1.X2._net615           6.118e-04       >       1.125e-06
+X1.X2._net642           5.507e-04       >       1.696e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 8.265e-03 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.123e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[10/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	6.81183 mA  	100.0             
+1.0 	5.31192 mA  	100.0	50.5911 mV   
+1.1*	387.302 uA  	100.0	3.25502 mV   
+2.0 	31.002 nA   	100.0	214.342 nV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              8.561e-03       >       1.230e-05
+X1.X2._net502           8.561e-03       >       1.230e-05
+X1.X2.vd1g              6.446e-04       >       1.132e-06
+X1.X2._net642           6.418e-04       >       1.786e-06
+X1.X2._net660           6.414e-04       >       1.786e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 8.561e-03 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.230e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[11/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	7.643 mA    	100.0             
+1.0*	7.643 mA    	 25.0	1.68039 V    
+2.0*	6.84456 mA  	 25.0	1.24497 V    
+3.0*	6.00749 mA  	 50.0	922.245 mV   
+4.0*	5.69187 mA  	100.0	447.199 mV   
+5.0*	3.68775 mA  	100.0	17.2041 mV   
+6.0 	4.7471 uA   	100.0	26.699 uV    
+6.1 	11.9012 nA  	100.0	61.5983 nV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              8.447e-03       >       1.345e-05
+X1.X2._net502           8.447e-03       >       1.345e-05
+X1.X2._net660           7.335e-04       >       1.889e-06
+X1.X2._net628           7.335e-04       >       1.889e-06
+X1.X2._net642           7.333e-04       >       1.889e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 8.447e-03 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.345e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[12/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	8.57559 mA  	100.0             
+1.0*	8.57559 mA  	  6.2	1.75966 V    
+2.0*	8.33153 mA  	  6.2	1.64413 V    
+3.0*	8.08413 mA  	  6.2	1.55121 V    
+4.0*	7.83278 mA  	  6.2	1.46277 V    
+5.0*	7.57748 mA  	  6.2	1.37863 V    
+6.0*	7.31869 mA  	 12.5	1.29864 V    
+7.0*	7.20514 mA  	 12.5	1.14624 V    
+8.0*	6.95393 mA  	 12.5	1.01071 V    
+9.0*	6.60338 mA  	 12.5	892.175 mV   
+10.0*	6.1877 mA   	 25.0	787.289 mV   
+11.0*	5.9546 mA   	 25.0	599.308 mV   
+12.0*	5.21717 mA  	 50.0	453.429 mV   
+13.0*	4.34758 mA  	100.0	229.563 mV   
+14.0*	1.68466 mA  	100.0	4.38566 mV   
+15.0 	1.34762 uA  	100.0	3.65408 uV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              7.303e-03       >       1.457e-05
+X1.X2._net502           7.303e-03       >       1.457e-05
+X1.X2._net660           7.994e-04       >       2.011e-06
+X1.X2._net628           7.994e-04       >       2.011e-06
+X1.X2._net642           7.976e-04       >       2.011e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 7.303e-03 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.457e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[13/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	9.62197 mA  	100.0             
+1.0*	9.62197 mA  	  3.1	2.14455 V    
+2.0*	9.47928 mA  	  3.1	2.07965 V    
+3.0*	9.33141 mA  	  3.1	2.01603 V    
+4.0*	9.17897 mA  	  3.1	1.95375 V    
+5.0*	9.02309 mA  	  3.1	1.89287 V    
+6.0*	8.86485 mA  	  3.1	1.83829 V    
+7.0*	8.70411 mA  	  6.2	1.78514 V    
+8.0*	8.6011 mA   	  6.2	1.68064 V    
+9.0*	8.45019 mA  	  6.2	1.58062 V    
+10.0*	8.26036 mA  	  6.2	1.48524 V    
+11.0*	8.03965 mA  	  6.2	1.39454 V    
+12.0*	7.79509 mA  	  6.2	1.30852 V    
+13.0*	7.53281 mA  	 12.5	1.22713 V    
+14.0*	7.38356 mA  	 12.5	1.07305 V    
+15.0*	7.05347 mA  	 12.5	936.947 mV   
+16.0*	6.61572 mA  	 25.0	817.358 mV   
+17.0*	6.30996 mA  	 50.0	609.112 mV   
+18.0*	6.19182 mA  	100.0	300.466 mV   
+19.0*	2.78085 mA  	100.0	6.65286 mV   
+20.0 	3.17651 uA  	100.0	6.15855 uV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              1.181e-02       >       1.558e-05
+X1.X2._net502           1.181e-02       >       1.558e-05
+X1.X2.vg1               9.180e-04       >       2.067e-06
+X1.X2._net660           8.551e-04       >       2.158e-06
+X1.X2._net628           8.551e-04       >       2.158e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 1.181e-02 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.558e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[14/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	10.796 mA   	100.0             
+1.0*	10.796 mA   	  3.1	2.36926 V    
+2.0*	10.6425 mA  	  3.1	2.28671 V    
+3.0*	10.4828 mA  	  3.1	2.20664 V    
+4.0*	10.3176 mA  	  3.1	2.12905 V    
+5.0*	10.1479 mA  	  3.1	2.05392 V    
+6.0*	9.9742 mA   	  3.1	1.98315 V    
+7.0*	9.79724 mA  	  6.2	1.91828 V    
+8.0*	9.69567 mA  	  6.2	1.7924 V     
+9.0*	9.53806 mA  	  6.2	1.6744 V     
+10.0*	9.33519 mA  	  6.2	1.56393 V    
+11.0*	9.10565 mA  	  6.2	1.46064 V    
+12.0*	8.8492 mA   	  6.2	1.36413 V    
+13.0*	8.57142 mA  	 12.5	1.27401 V    
+14.0*	8.48095 mA  	 12.5	1.10593 V    
+15.0*	8.16691 mA  	 12.5	960.403 mV   
+16.0*	7.71227 mA  	 25.0	834.458 mV   
+17.0*	7.52742 mA  	 25.0	621.075 mV   
+18.0*	6.59088 mA  	 50.0	463.581 mV   
+19.0*	5.38935 mA  	100.0	229.013 mV   
+20.0*	1.92649 mA  	100.0	3.25538 mV   
+21.0 	1.1924 uA   	100.0	1.9619 uV    
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              1.725e-02       >       1.646e-05
+X1.X2._net502           1.725e-02       >       1.646e-05
+X1.X2.vg1               1.428e-03       >       2.239e-06
+X1.X2.vd1g              1.200e-03       >       1.168e-06
+X1.X2._net615           1.159e-03       >       1.178e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 1.725e-02 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.646e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[15/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	12.1133 mA  	100.0             
+1.0*	12.1133 mA  	  3.1	2.41961 V    
+2.0*	11.9608 mA  	  3.1	2.33508 V    
+3.0*	11.7966 mA  	  3.1	2.25321 V    
+4.0*	11.6222 mA  	  3.1	2.17396 V    
+5.0*	11.439 mA   	  3.1	2.09729 V    
+6.0*	11.2485 mA  	  3.1	2.02317 V    
+7.0*	11.0516 mA  	  6.2	1.95153 V    
+8.0*	10.9377 mA  	  6.2	1.81315 V    
+9.0*	10.7478 mA  	  6.2	1.68505 V    
+10.0*	10.4992 mA  	  6.2	1.57083 V    
+11.0*	10.2059 mA  	  6.2	1.46416 V    
+12.0*	9.8797 mA   	 12.5	1.36466 V    
+13.0*	9.72289 mA  	 12.5	1.1794 V     
+14.0*	9.29567 mA  	 12.5	1.01964 V    
+15.0*	8.71297 mA  	 25.0	882.078 mV   
+16.0*	8.25577 mA  	 50.0	650.998 mV   
+17.0*	7.7462 mA   	100.0	317.087 mV   
+18.0*	3.07748 mA  	100.0	7.57417 mV   
+19.0 	2.07856 uA  	100.0	2.59342 uV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              2.303e-02       >       1.719e-05
+X1.X2._net502           2.303e-02       >       1.719e-05
+X1.X2.vg1               2.097e-03       >       2.441e-06
+X1.X2.vd1g              1.545e-03       >       1.170e-06
+X1.X2._net615           1.495e-03       >       1.182e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 2.303e-02 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.719e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[16/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	13.5914 mA  	100.0             
+1.0*	13.5914 mA  	  6.2	2.36241 V    
+2.0*	13.431 mA   	  6.2	2.21216 V    
+3.0*	13.1799 mA  	  6.2	2.07483 V    
+4.0*	12.857 mA   	  6.2	1.94512 V    
+5.0*	12.4809 mA  	  6.2	1.82282 V    
+6.0*	12.0669 mA  	 12.5	1.70765 V    
+7.0*	11.8211 mA  	 12.5	1.49069 V    
+8.0*	11.268 mA   	 12.5	1.30025 V    
+9.0*	10.5426 mA  	 25.0	1.13358 V    
+10.0*	9.9661 mA   	 50.0	842.466 mV   
+11.0*	9.72577 mA  	100.0	410.97 mV    
+12.0*	4.51356 mA  	100.0	9.98923 mV   
+13.0 	2.99083 uA  	100.0	6.47877 uV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              3.159e-02       >       1.785e-05
+X1.X2._net502           3.159e-02       >       1.785e-05
+X1.X2.vg1               2.900e-03       >       2.673e-06
+X1.X2.vd1g              2.022e-03       >       1.170e-06
+X1.X2._net615           1.965e-03       >       1.183e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 3.159e-02 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.785e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[17/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	15.2498 mA  	100.0             
+1.0*	15.2498 mA  	  6.2	2.50362 V    
+2.0*	15.0234 mA  	  6.2	2.3223 V     
+3.0*	14.7361 mA  	  6.2	2.15386 V    
+4.0*	14.4043 mA  	  6.2	1.99769 V    
+5.0*	14.0326 mA  	  6.2	1.85398 V    
+6.0*	13.6281 mA  	  6.2	1.72115 V    
+7.0*	13.1974 mA  	  6.2	1.59825 V    
+8.0*	12.7467 mA  	 12.5	1.48459 V    
+9.0*	12.5023 mA  	 12.5	1.27488 V    
+10.0*	11.977 mA   	 12.5	1.09674 V    
+11.0*	11.2731 mA  	 25.0	946.392 mV   
+12.0*	10.9205 mA  	 25.0	697.4 mV     
+13.0*	9.52938 mA  	 50.0	517.201 mV   
+14.0*	7.74024 mA  	100.0	252.884 mV   
+15.0*	2.70561 mA  	100.0	5.24396 mV   
+16.0 	2.0671 uA   	100.0	3.41694 uV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              3.672e-02       >       1.842e-05
+X1.X2._net502           3.672e-02       >       1.842e-05
+X1.X2.vg1               3.589e-03       >       2.938e-06
+X1.X2._net642           2.295e-03       >       3.016e-06
+X1.X2._net660           2.293e-03       >       3.016e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 3.672e-02 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.842e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[18/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	17.1106 mA  	100.0             
+1.0*	17.1106 mA  	  3.1	2.36156 V    
+2.0*	16.8266 mA  	100.0	2.27715 V    
+3.0*	290.623 mA  	100.0	345.815 mV   
+4.0*	10.2608 mA  	100.0	11.2508 mV   
+5.0 	16.4439 uA  	100.0	16.9464 uV   
+5.1 	54.135 nA   	100.0	57.1624 nV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              3.815e-02       >       1.886e-05
+X1.X2._net502           3.815e-02       >       1.886e-05
+X1.X2.vg1               4.123e-03       >       3.241e-06
+X1.X2._net642           3.034e-03       >       3.308e-06
+X1.X2._net660           3.032e-03       >       3.308e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 3.815e-02 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.886e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[19/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	19.1984 mA  	100.0             
+1.0*	19.1984 mA  	  6.2	2.41381 V    
+2.0*	18.8037 mA  	  6.2	2.25073 V    
+3.0*	18.309 mA   	  6.2	2.09915 V    
+4.0*	17.7417 mA  	 12.5	1.95821 V    
+5.0*	17.4939 mA  	 12.5	1.69643 V    
+6.0*	16.7219 mA  	 12.5	1.47096 V    
+7.0*	15.6587 mA  	 12.5	1.27651 V    
+8.0*	15.305 mA   	 25.0	1.11783 V    
+9.0*	13.7555 mA  	 50.0	826.123 mV   
+10.0*	11.6261 mA  	100.0	400.312 mV   
+11.0*	4.12822 mA  	100.0	6.24622 mV   
+12.0 	1.83311 uA  	100.0	4.10275 uV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              4.252e-02       >       1.917e-05
+X1.X2._net502           4.252e-02       >       1.917e-05
+X1.X2.vg1               4.616e-03       >       3.582e-06
+X1.X2._net642           3.829e-03       >       3.633e-06
+X1.X2._net660           3.827e-03       >       3.633e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 4.252e-02 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.917e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[20/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	21.5409 mA  	100.0             
+1.0*	21.5409 mA  	 12.5	2.45818 V    
+2.0*	21.2961 mA  	 12.5	2.10311 V    
+3.0*	20.3799 mA  	 12.5	1.80048 V    
+4.0*	19.0915 mA  	 25.0	1.54275 V    
+5.0*	17.987 mA   	 50.0	1.10594 V    
+6.0*	16.5599 mA  	100.0	497.396 mV   
+7.0*	6.58853 mA  	100.0	19.6393 mV   
+8.0 	14.7904 uA  	100.0	37.8407 uV   
+8.1 	77.0674 nA  	100.0	185.06 nV    
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              5.360e-02       >       1.939e-05
+X1.X2._net502           5.360e-02       >       1.939e-05
+X1.X2.vg1               5.265e-03       >       3.929e-06
+X1.X2._net642           4.417e-03       >       3.963e-06
+X1.X2._net660           4.415e-03       >       3.963e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 5.360e-02 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.939e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[21/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	24.1693 mA  	100.0             
+1.0*	24.1693 mA  	 12.5	2.14593 V    
+2.0*	23.3235 mA  	 12.5	1.77198 V    
+3.0*	22.0646 mA  	 25.0	1.46811 V    
+4.0*	21.7221 mA  	 25.0	981.05 mV    
+5.0*	19.0325 mA  	 50.0	671.051 mV   
+6.0*	15.5374 mA  	100.0	275.84 mV    
+7.0*	5.88729 mA  	100.0	16.8064 mV   
+8.0 	27.9826 uA  	100.0	65.8541 uV   
+8.1 	208.428 nA  	100.0	406.783 nV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              6.795e-02       >       1.954e-05
+X1.X2._net502           6.795e-02       >       1.954e-05
+X1.X2.vg1               6.340e-03       >       4.224e-06
+X1.X2._net660           4.732e-03       >       4.243e-06
+X1.X2._net628           4.732e-03       >       4.243e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 6.795e-02 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.954e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[22/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	27.1184 mA  	100.0             
+1.0*	27.1184 mA  	 12.5	1.41551 V    
+2.0*	26.7492 mA  	 12.5	1.11951 V    
+3.0*	25.7503 mA  	 12.5	911.761 mV   
+4.0*	24.3344 mA  	 25.0	775.912 mV   
+5.0*	23.9905 mA  	 25.0	574.251 mV   
+6.0*	21.088 mA   	 50.0	428.221 mV   
+7.0*	17.5042 mA  	100.0	218.884 mV   
+8.0*	6.1611 mA   	100.0	10.4488 mV   
+9.0 	21.0308 uA  	100.0	37.028 uV    
+9.1 	129.322 nA  	100.0	235.487 nV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              8.165e-02       >       1.967e-05
+X1.X2._net502           8.165e-02       >       1.967e-05
+X1.X2.vg1               7.501e-03       >       4.465e-06
+X1.X2.vd1g              5.266e-03       >       1.166e-06
+X1.X2._net615           5.218e-03       >       1.197e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 8.165e-02 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.967e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[23/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	30.4273 mA  	100.0             
+1.0*	30.4273 mA  	  6.2	1.30895 V    
+2.0*	29.5007 mA  	  6.2	1.25176 V    
+3.0*	28.502 mA   	 12.5	1.19422 V    
+4.0*	27.929 mA   	 12.5	1.07855 V    
+5.0*	26.638 mA   	 12.5	967.127 mV   
+6.0*	24.9305 mA  	 25.0	862.681 mV   
+7.0*	23.6048 mA  	 50.0	668.596 mV   
+8.0*	22.2192 mA  	100.0	353.365 mV   
+9.0*	8.37011 mA  	100.0	8.21064 mV   
+10.0 	33.4934 uA  	100.0	35.9906 uV   
+10.1 	229.549 nA  	100.0	257.712 nV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              9.473e-02       >       1.981e-05
+X1.X2._net502           9.473e-02       >       1.981e-05
+X1.X2.vg1               8.601e-03       >       4.690e-06
+X1.X2._net642           6.727e-03       >       4.680e-06
+X1.X2._net628           6.718e-03       >       4.680e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 9.473e-02 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.981e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[24/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	34.14 mA    	100.0             
+1.0*	34.14 mA    	 12.5	1.79464 V    
+2.0*	33.598 mA   	 12.5	1.60158 V    
+3.0*	32.0596 mA  	 12.5	1.42002 V    
+4.0*	29.9852 mA  	 25.0	1.25325 V    
+5.0*	28.4621 mA  	 25.0	949.721 mV   
+6.0*	24.5091 mA  	 50.0	713.296 mV   
+7.0*	21.9139 mA  	100.0	349.36 mV    
+8.0*	6.26168 mA  	100.0	2.79886 mV   
+9.0 	16.957 uA   	100.0	13.6503 uV   
+9.1 	83.7257 nA  	100.0	53.1405 nV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              1.078e-01       >       1.995e-05
+X1.X2._net502           1.078e-01       >       1.995e-05
+X1.X2.vg1               9.601e-03       >       4.905e-06
+X1.X2._net642           8.952e-03       >       4.880e-06
+X1.X2._net628           8.933e-03       >       4.880e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 1.078e-01 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.995e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[25/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	38.3058 mA  	100.0             
+1.0*	38.3058 mA  	 12.5	2.06465 V    
+2.0*	37.4557 mA  	 12.5	1.78876 V    
+3.0*	35.6768 mA  	 12.5	1.54774 V    
+4.0*	33.362 mA   	 25.0	1.33927 V    
+5.0*	31.5383 mA  	 25.0	981.556 mV   
+6.0*	27.0626 mA  	 25.0	723.255 mV   
+7.0*	24.7201 mA  	 50.0	516.204 mV   
+8.0*	15.7092 mA  	100.0	254.531 mV   
+9.0 	3.41309 mA  	100.0	1.39325 mV   
+9.1 	235.184 uA  	100.0	91.7393 uV   
+9.2 	15.8495 uA  	100.0	6.24936 uV   
+9.3 	1.05041 uA  	100.0	400.869 nV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              1.187e-01       >       2.012e-05
+X1.X2._net502           1.187e-01       >       2.012e-05
+X1.X2._net642           9.914e-03       >       5.073e-06
+X1.X2._net628           9.891e-03       >       5.074e-06
+X1.X2._net660           9.891e-03       >       5.074e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 1.187e-01 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 2.012e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB Sweep1[1].HB1[26/26] <PA_960MHz_CGH40010F_lib:PA_04_Output_Match:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	42.9798 mA  	100.0             
+1.0*	42.9798 mA  	 12.5	2.02265 V    
+2.0*	41.4702 mA  	 12.5	1.75471 V    
+3.0*	39.0864 mA  	 25.0	1.52542 V    
+4.0*	37.6883 mA  	 50.0	1.13219 V    
+5.0*	36.2579 mA  	100.0	558.335 mV   
+6.0*	13.5587 mA  	100.0	11.1186 mV   
+7.0 	48.9121 uA  	100.0	10.7438 uV   
+7.1 	329.522 nA  	100.0	68.3095 nV   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+X1._net415              1.268e-01       >       2.029e-05
+X1.X2._net502           1.268e-01       >       2.029e-05
+X1.X2._net642           9.625e-03       >       5.263e-06
+X1.X2._net628           9.599e-03       >       5.263e-06
+X1.X2._net660           9.599e-03       >       5.263e-06
+
+o Number of waveforms violating the HB truncation error check:
+        8 out of 10 waveforms.
+o Estimated max HB truncation error: 1.268e-01 @ waveform X1._net415 .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 2.029e-05 for this waveform.
+o A time-domain plot of the N__13 waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+Resource usage:
+    Total CPU time            =     0.83 seconds.
+    Simulation stopwatch time =     0.15 seconds.
+    Total stopwatch time      =     0.63 seconds.
+
+    Memory used:  126 MBytes
+
+    Max threads used:  36
+        (NOTE: max threads includes very-low-CPU-usage support threads,
+         as well as high-CPU-usage computational threads.)
+

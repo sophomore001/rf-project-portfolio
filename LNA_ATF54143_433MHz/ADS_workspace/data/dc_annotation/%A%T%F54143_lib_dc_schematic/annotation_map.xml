@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<annotation_files Version="1.0" Time="周五 9月 1 14:29:39 2023" Simulator="hpeesofsim">
+ <File name="annotation_1.xml">
+  <Controller name="SIM1.DC1">
+   <P>SIM1.VGS: 0.0000000000000000e+00</P>
+   <P>SIM1.VDS: 0.0000000000000000e+00</P>
+  </Controller>
+ </File>
+</annotation_files>

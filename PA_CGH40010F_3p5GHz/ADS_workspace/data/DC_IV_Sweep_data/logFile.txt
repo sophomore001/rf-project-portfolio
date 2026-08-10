@@ -1,0 +1,239 @@
+
+hpeesofsim (*) 640.shp Mar 23 2026, MINT version 5
+    (64-bit windows built: Tue Mar 24, 2026 04:31:30 +0000)
+
+***** Simulation started at Mon Jul 27 13:53:49 2026
+      Running on host: "communication-fundamentals"
+      In Directory: "D:\Program Files\Keysight\PA_960MHz_CGH40010F_wrk\data"
+      Process ID: 14328
+
+Warning detected by hpeesofsim during netlist flattening.
+    Resistor `X1.X2.R2' is shorted.
+
+Warning detected by hpeesofsim during netlist flattening.
+    Capacitor `X1.X2.C8' is shorted.
+
+Warning detected by hpeesofsim in topology check during circuit set up.
+    Number of nodes with no DC path to ground (topology corrected): 1
+
+
+CT Sweep1[1] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>   VGS=(-5->-1)
+
+DC Sweep1[1].DC1[1/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-5  VDS=(0->30)
+.Pt DC convergence is used.
+t=2.000e+02
+t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[2/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-4.9  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[3/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-4.8  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[4/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-4.7  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[5/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-4.6  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[6/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-4.5  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[7/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-4.4  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[8/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-4.3  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[9/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-4.2  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[10/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-4.1  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[11/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-4  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[12/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-3.9  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[13/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-3.8  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[14/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-3.7  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[15/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-3.6  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[16/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-3.5  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[17/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-3.4  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[18/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-3.3  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[19/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-3.2  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[20/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-3.1  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[21/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-3  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[22/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-2.9  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[23/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-2.8  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[24/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-2.7  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[25/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-2.6  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[26/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-2.5  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[27/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-2.4  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[28/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-2.3  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[29/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-2.2  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[30/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-2.1  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[31/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-2  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[32/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-1.9  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[33/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-1.8  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[34/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-1.7  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[35/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-1.6  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[36/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-1.5  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[37/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-1.4  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[38/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-1.3  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[39/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-1.2  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[40/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-1.1  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+DC Sweep1[1].DC1[41/41] <PA_960MHz_CGH40010F_lib:DC_IV_Sweep:schematic>  VGS=-1  VDS=(0->30)
+.t=2.796e+10
+.
+............................................................
+
+Resource usage:
+    Total CPU time            =     0.69 seconds.
+    Simulation stopwatch time =     0.20 seconds.
+    Total stopwatch time      =     0.61 seconds.
+
+    Memory used:  110 MBytes
+
+    Max threads used:  32
+        (NOTE: max threads includes very-low-CPU-usage support threads,
+         as well as high-CPU-usage computational threads.)
+

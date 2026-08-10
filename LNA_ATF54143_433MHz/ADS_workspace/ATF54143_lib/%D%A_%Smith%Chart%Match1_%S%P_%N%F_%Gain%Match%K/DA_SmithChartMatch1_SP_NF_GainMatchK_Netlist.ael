@@ -1,0 +1,12 @@
+AJ_SmithChart_NetList = list(list(0,2.7299192439619e-08,0,0,0,433000000),list(2,0,3.5083924562309e-12,0,0,433000000));
+AJ_SmithChart_TrailList = list(list(329.87310702126,-221.74756623054,177.45390224553,-225,296.10211772701,-320.73292679612,0,3),list(296.10211772701,-320.73292679612,325.00046209908,-225,225.00092419816,-224.999998,0,0));
+AJ_SmithChart_QList = list(1000000000,1000000000);
+AJ_SmithChart_QCheck = list(0,0);
+AJ_SmithChart_ZList = list(0,0);
+AJ_SmithChart_SourceX = 225.000002;
+AJ_SmithChart_SourceY = -224.999998;
+AJ_SmithChart_LoadX = 329.87310702126;
+AJ_SmithChart_LoadY = -221.74756623054;
+AJ_SmithChart_TailX = 225.00092419816;
+AJ_SmithChart_TailY = -224.999998;
+AJ_SmithChart_NodeSelectedIndex = -1;

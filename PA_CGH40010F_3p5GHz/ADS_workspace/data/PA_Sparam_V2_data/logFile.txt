@@ -1,0 +1,34 @@
+
+hpeesofsim (*) 640.shp Mar 23 2026, MINT version 5
+    (64-bit windows built: Tue Mar 24, 2026 04:31:30 +0000)
+
+***** Simulation started at Mon Jul 27 15:49:33 2026
+      Running on host: "communication-fundamentals"
+      In Directory: "D:\Program Files\Keysight\PA_960MHz_CGH40010F_wrk\data"
+      Process ID: 17884
+
+Warning detected by hpeesofsim during netlist flattening.
+    Resistor `X1.X2.R2' is shorted.
+
+Warning detected by hpeesofsim during netlist flattening.
+    Capacitor `X1.X2.C8' is shorted.
+
+Warning detected by hpeesofsim in topology check during circuit set up.
+    Number of nodes with no DC path to ground (topology corrected): 1
+
+Pt DC convergence is used.
+
+SP SP1[1] <PA_960MHz_CGH40010F_lib:PA_Sparam_V2:schematic>   freq=(2 GHz->6 GHz)
+
+
+Resource usage:
+    Total CPU time            =     2.19 seconds.
+    Simulation stopwatch time =     0.12 seconds.
+    Total stopwatch time      =     0.59 seconds.
+
+    Memory used:  124 MBytes
+
+    Max threads used:  36
+        (NOTE: max threads includes very-low-CPU-usage support threads,
+         as well as high-CPU-usage computational threads.)
+

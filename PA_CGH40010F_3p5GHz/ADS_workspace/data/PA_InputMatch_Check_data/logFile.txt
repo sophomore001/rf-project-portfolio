@@ -1,0 +1,24 @@
+
+hpeesofsim (*) 640.shp Mar 23 2026, MINT version 5
+    (64-bit windows built: Tue Mar 24, 2026 04:31:30 +0000)
+
+***** Simulation started at Tue Jul 28 13:20:49 2026
+      Running on host: "communication-fundamentals"
+      In Directory: "D:\Program Files\Keysight\PA_960MHz_CGH40010F_wrk\data"
+      Process ID: 24552
+
+
+SP SP1[1] <PA_960MHz_CGH40010F_lib:PA_InputMatch_Check:schematic>   freq=(3 GHz->4 GHz)
+
+
+Resource usage:
+    Total CPU time            =     9.66 seconds.
+    Simulation stopwatch time =     0.06 seconds.
+    Total stopwatch time      =     0.56 seconds.
+
+    Memory used:  120 MBytes
+
+    Max threads used:  36
+        (NOTE: max threads includes very-low-CPU-usage support threads,
+         as well as high-CPU-usage computational threads.)
+

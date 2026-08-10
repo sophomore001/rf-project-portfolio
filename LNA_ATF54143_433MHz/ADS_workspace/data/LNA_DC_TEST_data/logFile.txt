@@ -1,0 +1,175 @@
+
+hpeesofsim (*) 640.shp Mar 23 2026, MINT version 5
+    (64-bit windows built: Tue Mar 24, 2026 04:31:30 +0000)
+
+***** Simulation started at Sun Aug  2 14:24:00 2026
+      Running on host: "communication-fundamentals"
+      In Directory: "D:\Program Files\Keysight\ATF54143_wrk\data"
+      Process ID: 21752
+
+
+CT SIM1.S1[1] <ATF54143_lib:LNA_DC_TEST:schematic>   SIM1.VGS=(350e-03->750e-03)
+
+DC SIM1.S1[1].SIM1.DC1[1/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=350e-03  SIM1.VDS=(1->5)
+.Pt DC convergence is used.
+t=2.000e+02
+t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[2/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=363.793e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[3/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=377.586e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[4/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=391.379e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[5/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=405.172e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[6/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=418.966e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[7/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=432.759e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[8/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=446.552e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[9/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=460.345e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[10/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=474.138e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[11/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=487.931e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[12/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=501.724e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[13/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=515.517e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[14/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=529.31e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[15/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=543.103e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[16/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=556.897e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[17/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=570.69e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[18/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=584.483e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[19/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=598.276e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[20/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=612.069e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[21/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=625.862e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[22/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=639.655e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[23/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=653.448e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[24/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=667.241e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[25/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=681.034e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[26/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=694.828e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[27/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=708.621e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[28/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=722.414e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[29/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=736.207e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+DC SIM1.S1[1].SIM1.DC1[30/30] <ATF54143_lib:LNA_DC_TEST:schematic>  SIM1.VGS=750e-03  SIM1.VDS=(1->5)
+.t=2.796e+10
+.
+........................................
+
+Resource usage:
+    Total CPU time            =     0.86 seconds.
+    Simulation stopwatch time =     0.13 seconds.
+    Total stopwatch time      =     0.54 seconds.
+
+    Memory used:  112 MBytes
+
+    Max threads used:  33
+        (NOTE: max threads includes very-low-CPU-usage support threads,
+         as well as high-CPU-usage computational threads.)
+

@@ -1,0 +1,116 @@
+
+hpeesofsim (*) 640.shp Mar 23 2026, MINT version 5
+    (64-bit windows built: Tue Mar 24, 2026 04:31:30 +0000)
+
+***** Simulation started at Tue Jul 28 22:06:07 2026
+      Running on host: "communication-fundamentals"
+      In Directory: "D:\Program Files\Keysight\PA_960MHz_CGH40010F_wrk\data"
+      Process ID: 9468
+
+Warning detected by hpeesofsim during netlist flattening.
+    Resistor `X1.X2.R2' is shorted.
+
+Warning detected by hpeesofsim during netlist flattening.
+    Capacitor `X1.X2.C8' is shorted.
+
+Warning detected by hpeesofsim in LinearCollapse '_2_' during analysis.
+    LinearCollapse is disabled because there is 'HB' analysis present.
+
+Warning detected by hpeesofsim in topology check during circuit set up.
+    Number of nodes with only one device attached (topology corrected): 2
+    Number of nodes with no DC path to ground (topology corrected): 1
+
+Pt DC convergence is used.
+
+SP SP1[1] <PA_960MHz_CGH40010F_lib:PA_07_Final_HB_VGG:schematic>   freq=(100 MHz->10 GHz)
+
+
+CT Sweep1[1] <PA_960MHz_CGH40010F_lib:PA_07_Final_HB_VGG:schematic>   VGG=(-2.79->-2.69)
+
+HB Sweep1[1].HB1[1/5] <PA_960MHz_CGH40010F_lib:PA_07_Final_HB_VGG:schematic>
+    Number of tones:   1.
+    Number of frequencies:   22.
+    Number of time samples:  64.
+    Number of HB equations (problem size): 2236.
+    Auto mode: on.
+    Convergence mode: Auto.
+    Linear solver: direct.
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	1.03689 A   	100.0             
+1.0 	567.372 mA  	100.0	1.11302 V    
+1.1 	303.269 mA  	100.0	536.617 mV   
+1.2 	167.803 mA  	100.0	262.796 mV   
+1.3 	89.4304 mA  	100.0	157.902 mV   
+1.4 	48.2918 mA  	100.0	82.3404 mV   
+1.5 	23.6844 mA  	100.0	47.2732 mV   
+1.6 	11.359 mA   	100.0	22.4322 mV   
+1.7 	4.93214 mA  	100.0	10.1615 mV   
+1.8 	2.21423 mA  	100.0	4.15976 mV   
+1.9 	1.16779 mA  	100.0	1.67548 mV   
+1.10 	650.167 uA  	100.0	936.179 uV   
+1.11 	366.574 uA  	100.0	578.071 uV   
+1.12 	199.099 uA  	100.0	355.632 uV   
+1.13 	100.98 uA   	100.0	198.192 uV   
+1.14 	47.5883 uA  	100.0	100.428 uV   
+1.15 	20.8171 uA  	100.0	44.9716 uV   
+1.16 	8.80811 uA  	100.0	18.7378 uV   
+1.17 	4.31587 uA  	100.0	7.04285 uV   
+
+HB Sweep1[1].HB1[2/5] <PA_960MHz_CGH40010F_lib:PA_07_Final_HB_VGG:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	25.0025 mA  	100.0             
+1.0 	3.55598 mA  	100.0	10.3147 mV   
+1.1 	112.697 uA  	100.0	339.641 uV   
+1.2 	3.89992 uA  	100.0	11.1345 uV   
+1.3 	137.7 nA    	100.0	371.465 nV   
+
+HB Sweep1[1].HB1[3/5] <PA_960MHz_CGH40010F_lib:PA_07_Final_HB_VGG:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	25 mA       	100.0             
+1.0 	3.30036 mA  	100.0	8.71113 mV   
+1.1 	110.911 uA  	100.0	304.225 uV   
+1.2 	3.86675 uA  	100.0	10.4339 uV   
+1.3 	136.232 nA  	100.0	353.65 nV    
+
+HB Sweep1[1].HB1[4/5] <PA_960MHz_CGH40010F_lib:PA_07_Final_HB_VGG:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	25 mA       	100.0             
+1.0 	2.93975 mA  	100.0	7.19023 mV   
+1.1 	104.869 uA  	100.0	260.494 uV   
+1.2 	3.75795 uA  	100.0	9.26692 uV   
+1.3 	133.22 nA   	100.0	320.524 nV   
+
+HB Sweep1[1].HB1[5/5] <PA_960MHz_CGH40010F_lib:PA_07_Final_HB_VGG:schematic>
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	25 mA       	100.0             
+1.0 	3.56025 mA  	100.0	10.3599 mV   
+1.1 	110.354 uA  	100.0	306.146 uV   
+1.2 	3.805 uA    	100.0	9.87509 uV   
+1.3 	134.908 nA  	100.0	334.205 nV   
+
+Resource usage:
+    Total CPU time            =     1.02 seconds.
+    Simulation stopwatch time =     0.12 seconds.
+    Total stopwatch time      =     0.59 seconds.
+
+    Memory used:  127 MBytes
+
+    Max threads used:  36
+        (NOTE: max threads includes very-low-CPU-usage support threads,
+         as well as high-CPU-usage computational threads.)
+

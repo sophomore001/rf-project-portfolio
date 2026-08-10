@@ -1,0 +1,5 @@
+INCLUDE $HPEESOF_DIR/oalibs/analog_rf.defs
+INCLUDE $HPEESOF_DIR/oalibs/dsp.defs
+DEFINE PA_960MHz_CGH40010F_lib PA_960MHz_CGH40010F_lib
+ASSIGN PA_960MHz_CGH40010F_lib libMode shared
+INCLUDE CGH40_r6_converted/lib.defs
