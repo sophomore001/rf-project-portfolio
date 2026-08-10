@@ -1,0 +1,16 @@
+$begin 'imprintInfo'
+	FileVersion='2026R1'
+	$begin 'imprintIDMap'
+	$end 'imprintIDMap'
+	$begin 'PartsInfo'
+		Part(6, 'BASE', -1, 6, 7, 9, 10, 11, 8, 12)
+		Part(34, 'Box1', -1, 6, 36, 39, 38, 37, 35, 40)
+		Part(90, 'Box3', -1, 14, 187, 91, 92, 93, 94, 96, 186, 66, 67, 68, 260, 261, 262, 263)
+		Part(146, 'Rectangle1', -1, 1, 156)
+		Part(159, 'Region', -1, 6, 160, 162, 163, 164, 161, 165)
+	$end 'PartsInfo'
+	$begin 'PartAddtionalPiecesInfo'
+	$end 'PartAddtionalPiecesInfo'
+	$begin 'faceImprintInfo'
+	$end 'faceImprintInfo'
+$end 'imprintInfo'
