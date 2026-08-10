@@ -9,6 +9,11 @@
 *~
 *.lck
 **/.oalib/
+**/.oalib
+**/logFile.txt
+**/master.tag
+**/cdsinfo.tag
+**/tech.db
 
 # Operating-system files
 Thumbs.db
