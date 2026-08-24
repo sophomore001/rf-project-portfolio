@@ -3,7 +3,7 @@
 三个射频仿真项目的工程资料整理：
 
 - `PA_CGH40010F_3p5GHz/`：基于CGH40010F的3.5GHz功率放大器ADS工程。
-- `LNA_ATF54143_433MHz/`：基于ATF54143的433MHz低噪声放大器ADS工程。
+- `LNA_ATF54143_900MHz/`：基于ATF54143的900MHz低噪声放大器ADS工程。
 - `Patch_Antenna_5p2GHz/`：5.2GHz微带贴片天线HFSS教程复现资料。
 
 ## Evidence boundary
